@@ -1,14 +1,4 @@
-import test
-
-test.greetings()
-
-name = input("Enter your name: ")
-age = input("Ålder: ")
-
-print(name, age)
-
-#test.FeedMe(name, age)
-
-name, sum = test.Answer(5)
-
-print(name, sum)
+from data import create_data
+data_analyze = create_data()
+print("Antal värden:", len(data_analyze))
+print("Första tio värdena:", data_analyze[:10])
