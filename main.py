@@ -9,6 +9,6 @@ print(name, age)
 
 #test.FeedMe(name, age)
 
-#name, sum = test.Answer(5)
+name, sum = test.Answer(5)
 
-# print(name, sum)
+print(name, sum)
